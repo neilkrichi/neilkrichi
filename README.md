@@ -4,8 +4,13 @@
 
 </div>
 
+Senior software engineer with 9+ years building products in TypeScript, React,
+Ruby on Rails and Postgres. Right now I'm at Factorial, working on agentic
+workflows and developer tooling.
 
-I'm a Product Engineer and Frontend Developer with 8 years of experience, focused on delivering high-quality products at scale. 
+Most of my day-to-day code is in private repos, on my work account:
+[neil-krichi](https://github.com/neil-krichi). This profile is for side projects.
+
 I'm also a long distance runner (3:06 at the Lisbon Marathon) and a football nerd.
 
 <div>
