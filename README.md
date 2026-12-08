@@ -17,7 +17,7 @@ I'm also a long distance runner (3:06 at the Lisbon Marathon) and a football ner
 
 ### Favourite things I code with
 
-[![Javascript, TypeScript, ReactJS, NextJS](https://skillicons.dev/icons?i=js,ts,react,nextjs)](https://skillicons.dev) [![Node, Python, Postgres, AWS](https://skillicons.dev/icons?i=nodejs,py,postgres,aws)](https://skillicons.dev)
+[![Javascript, TypeScript, ReactJS, NextJS](https://skillicons.dev/icons?i=js,ts,react,nextjs)](https://skillicons.dev) [![Node, Python, Rails, Postgres, AWS](https://skillicons.dev/icons?i=nodejs,py,rails,postgres,aws)](https://skillicons.dev) <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.50.0/dark/openai.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.50.0/light/openai.png" alt="OpenAI" title="OpenAI" width="48" height="48"></picture> <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.50.0/light/claude-color.png" alt="Claude" title="Claude" width="48" height="48">
 
 ### Get in touch:
 
